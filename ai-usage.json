@@ -1,18 +1,18 @@
 {
   "plan": "Power",
-  "remainingPercent": 98,
+  "remainingPercent": 95,
   "resetAt": "2026-12-03T19:24:00+09:00",
   "resetText": "Dec 3 at 7:24 PM JST",
   "services": [
     {
       "name": "Muse",
       "plan": "Power",
-      "remainingPercent": 98,
+      "remainingPercent": 95,
       "resetAt": "2026-12-03T19:24:00+09:00",
       "resetText": "Dec 3 at 7:24 PM JST",
-      "usedPercent": 2
+      "usedPercent": 5
     }
   ],
-  "updatedAt": "2026-11-28T06:25:15+09:00",
-  "usedPercent": 2
+  "updatedAt": "2026-11-29T06:25:20+09:00",
+  "usedPercent": 5
 }
