@@ -1,8 +1,8 @@
 {
   "plan": "Power",
-  "remainingPercent": 8,
-  "resetAt": "2026-12-24T19:25:00+09:00",
-  "resetText": "Dec 24 at 7:25 PM JST",
-  "updatedAt": "2026-12-24T06:25:23+09:00",
-  "usedPercent": 92
+  "remainingPercent": 100,
+  "resetAt": "2026-12-31T19:27:00+09:00",
+  "resetText": "Dec 31 at 7:27 PM JST",
+  "updatedAt": "2026-12-25T06:25:21+09:00",
+  "usedPercent": 0
 }
